@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**Kanropink/Kanropink** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<div align="center">
+### ୨୧ 𝑴𝒊𝒕𝒔𝒖𝒓𝒊 𝑲𝒂𝒏𝒓𝒐𝒋𝒊 𝒌𝒊𝒏𝒏𝒊𝒆 &lt;𝟑 🌷
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExb3E2c3Ryb3IwOHd6NmplNTgyOGpkYWpnZjQxbmczbHI1Y3RsMG14dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Z65lcZb7AVNhMAleec/giphy.gif" width="800">
+
+<br>
+
+*₊˚⊹♡ love, pink and lots of love ♡⊹˚₊*
+
+</div>
